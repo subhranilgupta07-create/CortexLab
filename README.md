@@ -33,6 +33,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0704-binary-search](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0704-binary-search) |
+| [1051-height-checker](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1051-height-checker) |
 | [1267-count-servers-that-communicate](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1572-matrix-diagonal-sum](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1572-matrix-diagonal-sum) |
@@ -208,6 +209,7 @@
 | [0268-missing-number](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0349-intersection-of-two-arrays) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1051-height-checker](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
@@ -328,6 +330,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1051-height-checker) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -380,4 +383,8 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1267-count-servers-that-communicate) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
