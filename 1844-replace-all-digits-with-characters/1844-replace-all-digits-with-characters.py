@@ -1,12 +1,7 @@
-import re
 class Solution(object):
     def replaceDigits(self, s):
-        ch = 'a'
-        a = ""
-        for i in range(len(s)):
-            if re.match(r"[0-9]", s[i]):
-                a += chr(ord(ch) + int(s[i]))
-            else:
-                a += s[i]
-                ch = s[i]
-        return a
+        a = list(s)
+        for i in range (len(a)):
+            if (i % 2 != 0):
+                a[i] = chr(ord(a[i - 1]) + int(a[i]))
+        return ''.join(map(str, a))        
