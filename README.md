@@ -38,6 +38,7 @@
 | [1051-height-checker](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1051-height-checker) |
 | [1267-count-servers-that-communicate](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1436-destination-city](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1436-destination-city) |
 | [1572-matrix-diagonal-sum](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1572-matrix-diagonal-sum) |
 | [1748-sum-of-unique-elements](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1748-sum-of-unique-elements) |
 | [1920-build-array-from-permutation](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1920-build-array-from-permutation) |
@@ -71,6 +72,7 @@
 | [0268-missing-number](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0349-intersection-of-two-arrays) |
 | [1079-letter-tile-possibilities](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1079-letter-tile-possibilities) |
+| [1436-destination-city](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1436-destination-city) |
 | [1748-sum-of-unique-elements](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1748-sum-of-unique-elements) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2347-best-poker-hand](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2347-best-poker-hand) |
@@ -171,6 +173,7 @@
 | [0917-reverse-only-letters](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0917-reverse-only-letters) |
 | [1021-remove-outermost-parentheses](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1021-remove-outermost-parentheses) |
 | [1079-letter-tile-possibilities](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1079-letter-tile-possibilities) |
+| [1436-destination-city](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1436-destination-city) |
 | [1844-replace-all-digits-with-characters](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1844-replace-all-digits-with-characters) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2124-check-if-all-as-appears-before-all-bs) |
