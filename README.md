@@ -43,6 +43,7 @@
 | [1748-sum-of-unique-elements](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1748-sum-of-unique-elements) |
 | [1920-build-array-from-permutation](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1920-build-array-from-permutation) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2097-valid-arrangement-of-pairs) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2347-best-poker-hand](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2347-best-poker-hand) |
@@ -390,6 +391,7 @@
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0332-reconstruct-itinerary) |
 | [1267-count-servers-that-communicate](https://github.com/subhranilgupta07-create/CortexLab/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -406,6 +408,7 @@
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2097-valid-arrangement-of-pairs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -414,12 +417,15 @@
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Path
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2097-valid-arrangement-of-pairs) |
 ## Semi-Eulerian Graph
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/subhranilgupta07-create/CortexLab/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/subhranilgupta07-create/CortexLab/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
